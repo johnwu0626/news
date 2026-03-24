@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>政治修羅場 | 撿槍小編 X 獨家政治內幕</title>
+    <meta name="description" content="撿槍小編坐鎮，專門拆解話術、揭露不敢公開的賣台內幕。從立法院攻防到兩岸角力，最辛辣的政治評論。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Inter"', '"Noto Sans TC"', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        steam: { body:'#171a21', content:'#1b2838', card:'#2a475e', hover:'#3d6c8e' },
+                        brand: '#1a9fff',
+                        disc: '#a2db12',
+                        txt: { head:'#ffffff', body:'#c7d5e0', sec:'#8f98a0', muted:'#556772' },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', 'Noto Sans TC', system-ui, sans-serif; background: #171a21; color: #c7d5e0; }
+        ::-webkit-scrollbar{width:6px} ::-webkit-scrollbar-track{background:#1b2838}
+        ::-webkit-scrollbar-thumb{background:#3d6c8e;border-radius:3px} ::-webkit-scrollbar-thumb:hover{background:#4d8db5}
+        a { color: #1a9fff; transition: color 0.2s; }
+        a:hover { color: #ffffff; }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- ═══ 雙層導覽列 ═══ -->
+    <header class="sticky top-0 z-50">
+        <nav class="bg-steam-body/95 backdrop-blur-xl border-b border-white/[0.06]">
+            <div class="max-w-[1200px] mx-auto px-6 h-[40px] flex items-center justify-between">
+                <a href="index.html" class="text-white font-bold text-sm tracking-wide hover:text-brand no-underline">
+                    政治修羅場：誰在出賣台灣？
+                </a>
+                <div class="flex items-center gap-1 text-xs">
+                    <a href="index.html" class="text-txt-sec hover:text-white px-3 py-1.5 rounded-sm hover:bg-steam-card/50 transition-all no-underline">首頁</a>
+                </div>
+            </div>
+        </nav>
+        <nav class="bg-steam-content/95 backdrop-blur-xl border-b border-white/[0.06]">
+            <div class="max-w-[1200px] mx-auto px-6 h-[48px] flex items-center gap-1">
+                <a href="index.html" class="text-txt-sec hover:text-white px-4 py-2 text-sm font-medium rounded-sm border-b-2 border-transparent hover:border-brand/50 transition-all no-underline">關於撿槍小編</a>
+                <a href="news.html" class="text-txt-sec hover:text-white px-4 py-2 text-sm font-medium rounded-sm border-b-2 border-transparent hover:border-brand/50 transition-all no-underline">全民大公審</a>
+                <a href="tw-judge.html" class="text-white px-4 py-2 text-sm font-medium rounded-sm border-b-2 border-brand no-underline">政治修羅場</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ═══ 頁面標題 ═══ -->
+    <section class="relative overflow-hidden">
+        <img src="images/banner-judge.png" alt="政治修羅場" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-steam-body via-steam-body/70 to-steam-body/30"></div>
+        <div class="relative max-w-[1200px] mx-auto px-6 py-16">
+            <span class="inline-block bg-[#ffc82c]/20 text-[#ffc82c] text-xs font-bold px-3 py-1 rounded-sm mb-4 tracking-wider uppercase">獨家專欄</span>
+            <h1 class="text-3xl md:text-4xl font-black text-white mb-3 tracking-tight">政治修羅場</h1>
+            <p class="text-txt-sec text-sm">全民大公審 — 揭露主流媒體不敢報的政治內幕</p>
+        </div>
+    </section>
+
+    <!-- ═══ 文章內容 ═══ -->
+    <main class="max-w-[1200px] mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <!-- 文章主體 -->
+            <article class="lg:col-span-2 bg-steam-content rounded p-8 shadow-lg shadow-black/40">
+                <!-- 文章 Meta -->
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-[#ffc82c]/20 text-[#ffc82c] text-[10px] font-bold px-2 py-0.5 rounded-sm">政治評論</span>
+                    <span class="text-txt-muted text-xs">2025/12/16</span>
+                    <span class="text-txt-muted text-xs">10 則留言</span>
+                </div>
+
+                <h2 class="text-2xl font-bold text-white mb-6 tracking-wide leading-snug">
+                    撿槍小編 X 政治修羅場：這裡沒有假中立，只有守護台灣的真話
+                </h2>
+
+                <div class="space-y-5 text-txt-body leading-relaxed text-sm">
+                    <p>
+                        你是誰？為什麼這麼敢講？
+                    </p>
+                    <p>
+                        我是<span class="text-white font-medium">撿槍小編</span>，【政治修羅場】的創立者。在這個充斥著假新聞與政治話術的時代，我們選擇站出來，用最直接的方式告訴你——誰在出賣台灣。
+                    </p>
+
+                    <div class="bg-steam-card/40 border-l-2 border-brand rounded-sm p-5 my-6">
+                        <p class="text-white font-medium text-base mb-2">「我們拒絕假中立。」</p>
+                        <p class="text-txt-sec text-sm">
+                            當有人試圖用「兩邊都有問題」來模糊焦點時，我們會指出：不是所有問題都等量齊觀。民主與威權、自由與壓迫，這些選擇沒有灰色地帶。
+                        </p>
+                    </div>
+
+                    <h3 class="text-lg font-bold text-white mt-8 mb-3">為什麼成立政治修羅場？</h3>
+                    <p>
+                        台灣的政治環境日趨複雜。從立法院的攻防戰到兩岸關係的角力，每天都有海量的新聞與評論在爭奪你的注意力。但在這些喧囂之中，真正有價值的分析和觀點，往往被淹沒在情緒化的口水戰中。
+                    </p>
+                    <p>
+                        政治修羅場的使命，就是在這片混亂中為你提供一把利劍——一把由事實和邏輯打造的利劍。我們不做「客觀中立」的牆頭草，而是堅定站在守護台灣民主與主權的立場上。
+                    </p>
+
+                    <h3 class="text-lg font-bold text-white mt-8 mb-3">我們怎麼做？</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <span class="inline-block w-2 h-2 bg-brand rounded-sm mt-1.5 flex-shrink-0"></span>
+                            <span><span class="text-white font-medium">拆解政治話術</span> — 一一揭露親中勢力使用的敘事手法與認知操弄。</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="inline-block w-2 h-2 bg-brand rounded-sm mt-1.5 flex-shrink-0"></span>
+                            <span><span class="text-white font-medium">深度政策分析</span> — 從數據與法條出發，拆解複雜的政策議題。</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="inline-block w-2 h-2 bg-brand rounded-sm mt-1.5 flex-shrink-0"></span>
+                            <span><span class="text-white font-medium">戰鬥懶人包</span> — 將複雜議題整理成準確、好懂、好分享的摘要。</span>
+                        </li>
+                    </ul>
+
+                    <h3 class="text-lg font-bold text-white mt-8 mb-3">加入我們的戰鬥</h3>
+                    <p>
+                        如果你受夠了政客的謊言、受夠了「兩邊都有錯」的假中立，那麼歡迎你來到政治修羅場。在這裡，我們用犀利的筆鋒，守護每一寸台灣的自由土地。
+                    </p>
+
+                    <div class="border-t border-steam-card pt-6 mt-8 flex items-center justify-between">
+                        <a href="news.html" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#5c7e10] to-[#709219] text-[#d2efa9] px-6 py-2.5 rounded-sm font-bold text-sm hover:brightness-110 hover:scale-[1.02] active:scale-[0.98] transition-all no-underline">
+                            ← 回到全民大公審
+                        </a>
+                        <div class="flex items-center gap-3">
+                            <button class="border border-txt-sec text-txt-sec hover:border-brand hover:text-brand rounded-sm px-3 py-1.5 text-xs font-medium transition-all">
+                                分享
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 側欄 -->
+            <aside class="space-y-6">
+                <div class="bg-steam-content rounded p-6 shadow-lg shadow-black/40">
+                    <h3 class="text-sm font-bold text-white mb-3 tracking-wide">關於作者</h3>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 bg-steam-card rounded-sm flex items-center justify-center text-brand font-black text-lg">撿</div>
+                        <div>
+                            <div class="text-sm text-white font-medium">撿槍小編</div>
+                            <div class="text-xs text-txt-muted">駐站觀察員 / 政治修羅場創辦人</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-txt-sec leading-relaxed">
+                        拒絕假中立，用事實與邏輯捍衛台灣的民主與自由。
+                    </p>
+                </div>
+
+                <div class="bg-steam-content rounded p-6 shadow-lg shadow-black/40">
+                    <h3 class="text-sm font-bold text-white mb-3 tracking-wide">延伸閱讀</h3>
+                    <div class="space-y-3">
+                        <a href="news.html" class="block bg-steam-card/40 hover:bg-steam-hover rounded-sm p-3 transition-all no-underline group">
+                            <div class="text-sm text-txt-body group-hover:text-white transition-colors">勞保改革不能等</div>
+                            <div class="text-xs text-txt-muted mt-1">2026/03/23</div>
+                        </a>
+                        <a href="news.html" class="block bg-steam-card/40 hover:bg-steam-hover rounded-sm p-3 transition-all no-underline group">
+                            <div class="text-sm text-txt-body group-hover:text-white transition-colors">軍演演不掉台灣的意志</div>
+                            <div class="text-xs text-txt-muted mt-1">2026/03/20</div>
+                        </a>
+                        <a href="news.html" class="block bg-steam-card/40 hover:bg-steam-hover rounded-sm p-3 transition-all no-underline group">
+                            <div class="text-sm text-txt-body group-hover:text-white transition-colors">憲法判決守護民主制衡</div>
+                            <div class="text-xs text-txt-muted mt-1">2026/03/15</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-steam-content rounded p-6 shadow-lg shadow-black/40">
+                    <h3 class="text-sm font-bold text-white mb-3 tracking-wide">留言</h3>
+                    <div class="text-center py-6">
+                        <div class="text-3xl mb-2">💬</div>
+                        <div class="text-xs text-txt-muted">10 則留言</div>
+                        <button class="mt-3 bg-gradient-to-r from-brand to-[#47bfff] text-white rounded-sm px-4 py-2 text-xs font-bold hover:brightness-110 transition-all">
+                            加入討論
+                        </button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="bg-steam-body border-t border-white/[0.06] py-10 px-6">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="flex items-center gap-6 text-xs text-txt-muted">
+                    <a href="index.html" class="hover:text-white transition-colors no-underline text-txt-muted">關於</a>
+                    <a href="news.html" class="hover:text-white transition-colors no-underline text-txt-muted">全民大公審</a>
+                    <a href="tw-judge.html" class="hover:text-white transition-colors no-underline text-txt-muted">政治修羅場</a>
+                </div>
+                <div class="text-xs text-txt-muted">
+                    © 2026 政治修羅場：誰在出賣台灣？ All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
